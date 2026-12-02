@@ -1,0 +1,798 @@
+{
+ "instance_id": "P10_slides",
+ "source": "Table de compétences, slide 28 Fil_Rouge_IA_Santé / slides 9-11 Fil_Rouge_5-slides",
+ "time_unit": "slot (1 unidade de tempo)",
+ "skills": {
+  "C1": {
+   "capacity": 1
+  },
+  "C2": {
+   "capacity": 1
+  },
+  "C3": {
+   "capacity": 1
+  },
+  "C4": {
+   "capacity": 1
+  },
+  "C5": {
+   "capacity": 1
+  },
+  "C6": {
+   "capacity": 1
+  }
+ },
+ "patients": [
+  {
+   "patient_id": "P1",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C1": 2
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C1": 1,
+      "C2": 1
+     }
+    },
+    {
+     "op": 3,
+     "requires": {
+      "C1": 1,
+      "C3": 1
+     }
+    },
+    {
+     "op": 4,
+     "requires": {
+      "C1": 1,
+      "C2": 2
+     }
+    },
+    {
+     "op": 5,
+     "requires": {
+      "C4": 1,
+      "C5": 2,
+      "C6": 1
+     }
+    }
+   ]
+  },
+  {
+   "patient_id": "P2",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C2": 1,
+      "C3": 1
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C2": 1,
+      "C3": 1
+     }
+    },
+    {
+     "op": 3,
+     "requires": {
+      "C2": 1
+     }
+    }
+   ]
+  },
+  {
+   "patient_id": "P3",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C3": 2
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C3": 1
+     }
+    }
+   ]
+  },
+  {
+   "patient_id": "P4",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C4": 2
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C5": 1,
+      "C6": 1
+     }
+    },
+    {
+     "op": 3,
+     "requires": {
+      "C6": 2
+     }
+    },
+    {
+     "op": 4,
+     "requires": {
+      "C4": 2
+     }
+    },
+    {
+     "op": 5,
+     "requires": {
+      "C1": 1,
+      "C2": 1
+     }
+    }
+   ]
+  },
+  {
+   "patient_id": "P5",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C2": 2
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C5": 1
+     }
+    },
+    {
+     "op": 3,
+     "requires": {
+      "C5": 1,
+      "C6": 1
+     }
+    },
+    {
+     "op": 4,
+     "requires": {
+      "C4": 1,
+      "C5": 1
+     }
+    },
+    {
+     "op": 5,
+     "requires": {
+      "C3": 1
+     }
+    }
+   ]
+  },
+  {
+   "patient_id": "P6",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C1": 1
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C4": 1
+     }
+    },
+    {
+     "op": 3,
+     "requires": {
+      "C6": 1
+     }
+    }
+   ]
+  },
+  {
+   "patient_id": "P7",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C6": 2
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C1": 1
+     }
+    },
+    {
+     "op": 3,
+     "requires": {
+      "C5": 1,
+      "C6": 1
+     }
+    },
+    {
+     "op": 4,
+     "requires": {
+      "C3": 1
+     }
+    }
+   ]
+  },
+  {
+   "patient_id": "P8",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C3": 1,
+      "C5": 1
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C2": 1,
+      "C5": 1
+     }
+    },
+    {
+     "op": 3,
+     "requires": {
+      "C3": 1,
+      "C6": 1
+     }
+    },
+    {
+     "op": 4,
+     "requires": {
+      "C6": 1
+     }
+    }
+   ]
+  },
+  {
+   "patient_id": "P9",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C5": 1
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C4": 1
+     }
+    },
+    {
+     "op": 3,
+     "requires": {
+      "C1": 1
+     }
+    }
+   ]
+  },
+  {
+   "patient_id": "P10",
+   "arrival": 0,
+   "operations": [
+    {
+     "op": 1,
+     "requires": {
+      "C4": 1
+     }
+    },
+    {
+     "op": 2,
+     "requires": {
+      "C4": 1,
+      "C5": 1
+     }
+    },
+    {
+     "op": 3,
+     "requires": {
+      "C1": 1,
+      "C2": 1
+     }
+    },
+    {
+     "op": 4,
+     "requires": {
+      "C4": 1
+     }
+    }
+   ]
+  }
+ ],
+ "ga_params_slide": {
+  "pop_size": 20,
+  "p_cross": 0.75,
+  "p_mut_add": 0.025,
+  "p_mut_remove": 0.025,
+  "generations": 2000
+ },
+ "reference_solution": {
+  "description": "Gantt do slide 11 (Fil_Rouge_5-slides)",
+  "Cmax": 15,
+  "DTS_mean": 13.1,
+  "CSR": 520,
+  "schedule": [
+   {
+    "patient": "P1",
+    "op": 1,
+    "skill": "C1",
+    "start": 0,
+    "end": 1
+   },
+   {
+    "patient": "P1",
+    "op": 1,
+    "skill": "C1",
+    "start": 1,
+    "end": 2
+   },
+   {
+    "patient": "P1",
+    "op": 2,
+    "skill": "C1",
+    "start": 3,
+    "end": 4
+   },
+   {
+    "patient": "P6",
+    "op": 1,
+    "skill": "C1",
+    "start": 4,
+    "end": 5
+   },
+   {
+    "patient": "P7",
+    "op": 2,
+    "skill": "C1",
+    "start": 6,
+    "end": 7
+   },
+   {
+    "patient": "P1",
+    "op": 3,
+    "skill": "C1",
+    "start": 7,
+    "end": 8
+   },
+   {
+    "patient": "P1",
+    "op": 4,
+    "skill": "C1",
+    "start": 10,
+    "end": 11
+   },
+   {
+    "patient": "P9",
+    "op": 3,
+    "skill": "C1",
+    "start": 11,
+    "end": 12
+   },
+   {
+    "patient": "P10",
+    "op": 3,
+    "skill": "C1",
+    "start": 13,
+    "end": 14
+   },
+   {
+    "patient": "P4",
+    "op": 5,
+    "skill": "C1",
+    "start": 14,
+    "end": 15
+   },
+   {
+    "patient": "P5",
+    "op": 1,
+    "skill": "C2",
+    "start": 0,
+    "end": 1
+   },
+   {
+    "patient": "P5",
+    "op": 1,
+    "skill": "C2",
+    "start": 1,
+    "end": 2
+   },
+   {
+    "patient": "P2",
+    "op": 1,
+    "skill": "C2",
+    "start": 2,
+    "end": 3
+   },
+   {
+    "patient": "P1",
+    "op": 2,
+    "skill": "C2",
+    "start": 3,
+    "end": 4
+   },
+   {
+    "patient": "P8",
+    "op": 2,
+    "skill": "C2",
+    "start": 5,
+    "end": 6
+   },
+   {
+    "patient": "P2",
+    "op": 2,
+    "skill": "C2",
+    "start": 6,
+    "end": 7
+   },
+   {
+    "patient": "P2",
+    "op": 3,
+    "skill": "C2",
+    "start": 8,
+    "end": 9
+   },
+   {
+    "patient": "P1",
+    "op": 4,
+    "skill": "C2",
+    "start": 11,
+    "end": 12
+   },
+   {
+    "patient": "P1",
+    "op": 4,
+    "skill": "C2",
+    "start": 12,
+    "end": 13
+   },
+   {
+    "patient": "P10",
+    "op": 3,
+    "skill": "C2",
+    "start": 13,
+    "end": 14
+   },
+   {
+    "patient": "P4",
+    "op": 5,
+    "skill": "C2",
+    "start": 14,
+    "end": 15
+   },
+   {
+    "patient": "P8",
+    "op": 1,
+    "skill": "C3",
+    "start": 0,
+    "end": 1
+   },
+   {
+    "patient": "P2",
+    "op": 1,
+    "skill": "C3",
+    "start": 2,
+    "end": 3
+   },
+   {
+    "patient": "P3",
+    "op": 1,
+    "skill": "C3",
+    "start": 4,
+    "end": 5
+   },
+   {
+    "patient": "P3",
+    "op": 1,
+    "skill": "C3",
+    "start": 5,
+    "end": 6
+   },
+   {
+    "patient": "P2",
+    "op": 2,
+    "skill": "C3",
+    "start": 6,
+    "end": 7
+   },
+   {
+    "patient": "P1",
+    "op": 3,
+    "skill": "C3",
+    "start": 7,
+    "end": 8
+   },
+   {
+    "patient": "P3",
+    "op": 2,
+    "skill": "C3",
+    "start": 9,
+    "end": 10
+   },
+   {
+    "patient": "P8",
+    "op": 3,
+    "skill": "C3",
+    "start": 10,
+    "end": 11
+   },
+   {
+    "patient": "P5",
+    "op": 5,
+    "skill": "C3",
+    "start": 13,
+    "end": 14
+   },
+   {
+    "patient": "P7",
+    "op": 4,
+    "skill": "C3",
+    "start": 14,
+    "end": 15
+   },
+   {
+    "patient": "P4",
+    "op": 1,
+    "skill": "C4",
+    "start": 0,
+    "end": 1
+   },
+   {
+    "patient": "P4",
+    "op": 1,
+    "skill": "C4",
+    "start": 1,
+    "end": 2
+   },
+   {
+    "patient": "P10",
+    "op": 1,
+    "skill": "C4",
+    "start": 3,
+    "end": 4
+   },
+   {
+    "patient": "P9",
+    "op": 2,
+    "skill": "C4",
+    "start": 5,
+    "end": 6
+   },
+   {
+    "patient": "P10",
+    "op": 2,
+    "skill": "C4",
+    "start": 7,
+    "end": 8
+   },
+   {
+    "patient": "P6",
+    "op": 2,
+    "skill": "C4",
+    "start": 8,
+    "end": 9
+   },
+   {
+    "patient": "P4",
+    "op": 4,
+    "skill": "C4",
+    "start": 10,
+    "end": 11
+   },
+   {
+    "patient": "P4",
+    "op": 4,
+    "skill": "C4",
+    "start": 11,
+    "end": 12
+   },
+   {
+    "patient": "P5",
+    "op": 4,
+    "skill": "C4",
+    "start": 12,
+    "end": 13
+   },
+   {
+    "patient": "P1",
+    "op": 5,
+    "skill": "C4",
+    "start": 13,
+    "end": 14
+   },
+   {
+    "patient": "P10",
+    "op": 4,
+    "skill": "C4",
+    "start": 14,
+    "end": 15
+   },
+   {
+    "patient": "P8",
+    "op": 1,
+    "skill": "C5",
+    "start": 0,
+    "end": 1
+   },
+   {
+    "patient": "P9",
+    "op": 1,
+    "skill": "C5",
+    "start": 2,
+    "end": 3
+   },
+   {
+    "patient": "P5",
+    "op": 2,
+    "skill": "C5",
+    "start": 3,
+    "end": 4
+   },
+   {
+    "patient": "P4",
+    "op": 2,
+    "skill": "C5",
+    "start": 4,
+    "end": 5
+   },
+   {
+    "patient": "P8",
+    "op": 2,
+    "skill": "C5",
+    "start": 5,
+    "end": 6
+   },
+   {
+    "patient": "P5",
+    "op": 3,
+    "skill": "C5",
+    "start": 6,
+    "end": 7
+   },
+   {
+    "patient": "P10",
+    "op": 2,
+    "skill": "C5",
+    "start": 7,
+    "end": 8
+   },
+   {
+    "patient": "P7",
+    "op": 3,
+    "skill": "C5",
+    "start": 9,
+    "end": 10
+   },
+   {
+    "patient": "P5",
+    "op": 4,
+    "skill": "C5",
+    "start": 12,
+    "end": 13
+   },
+   {
+    "patient": "P1",
+    "op": 5,
+    "skill": "C5",
+    "start": 13,
+    "end": 14
+   },
+   {
+    "patient": "P1",
+    "op": 5,
+    "skill": "C5",
+    "start": 14,
+    "end": 15
+   },
+   {
+    "patient": "P7",
+    "op": 1,
+    "skill": "C6",
+    "start": 0,
+    "end": 1
+   },
+   {
+    "patient": "P7",
+    "op": 1,
+    "skill": "C6",
+    "start": 1,
+    "end": 2
+   },
+   {
+    "patient": "P4",
+    "op": 2,
+    "skill": "C6",
+    "start": 4,
+    "end": 5
+   },
+   {
+    "patient": "P5",
+    "op": 3,
+    "skill": "C6",
+    "start": 6,
+    "end": 7
+   },
+   {
+    "patient": "P4",
+    "op": 3,
+    "skill": "C6",
+    "start": 7,
+    "end": 8
+   },
+   {
+    "patient": "P4",
+    "op": 3,
+    "skill": "C6",
+    "start": 8,
+    "end": 9
+   },
+   {
+    "patient": "P7",
+    "op": 3,
+    "skill": "C6",
+    "start": 9,
+    "end": 10
+   },
+   {
+    "patient": "P8",
+    "op": 3,
+    "skill": "C6",
+    "start": 10,
+    "end": 11
+   },
+   {
+    "patient": "P6",
+    "op": 3,
+    "skill": "C6",
+    "start": 11,
+    "end": 12
+   },
+   {
+    "patient": "P8",
+    "op": 4,
+    "skill": "C6",
+    "start": 13,
+    "end": 14
+   },
+   {
+    "patient": "P1",
+    "op": 5,
+    "skill": "C6",
+    "start": 14,
+    "end": 15
+   }
+  ]
+ },
+ "lower_bounds": {
+  "Cmax": 11
+ }
+}

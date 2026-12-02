@@ -1,0 +1,13 @@
+mode,A,B,F_media_A,F_media_B,p_bruto,p_holm,significativo_5pct,melhor
+simultaneous,AG,RS,0.693012,0.691384,2.5e-05,0.000148,True,RS
+simultaneous,AG_tuned,RS,0.6923,0.691384,0.001305,0.006527,True,RS
+simultaneous,AG,TABOU,0.693012,0.692363,0.018293,0.07317,False,empate
+simultaneous,TABOU,RS,0.692363,0.691384,0.021498,0.07317,False,empate
+simultaneous,AG,AG_tuned,0.693012,0.6923,0.167609,0.335219,False,empate
+simultaneous,AG_tuned,TABOU,0.6923,0.692363,0.268199,0.335219,False,empate
+flexible,AG,TABOU,0.672778,0.669356,0.000165,0.000987,True,TABOU
+flexible,AG,RS,0.672778,0.669572,0.001976,0.009881,True,RS
+flexible,AG_tuned,TABOU,0.670462,0.669356,0.004111,0.016443,True,TABOU
+flexible,AG_tuned,RS,0.670462,0.669572,0.045638,0.136915,False,empate
+flexible,AG,AG_tuned,0.672778,0.670462,0.136902,0.273804,False,empate
+flexible,TABOU,RS,0.669356,0.669572,0.321305,0.321305,False,empate

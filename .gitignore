@@ -1,0 +1,17 @@
+# Documents de travail de l'équipe (slides du cours, zips, brouillons)
+equipe/
+
+# Données patients : base brute et données nettoyées (confidentielles et volumineuses)
+*.xlsx
+data/clean/*.parquet
+
+# Copies brutes des résultats envoyés par l'équipe (déjà intégrés dans results/)
+results/externos/
+
+# Fichiers temporaires
+~$*
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db

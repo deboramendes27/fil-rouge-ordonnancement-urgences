@@ -1,0 +1,9 @@
+mode,algo,F_media,pct_melhor_conhecido,aval_ate_melhor_conhecido,pos_qualidade,pos_confiabilidade,pos_velocidade,pos_media
+simultaneous,TABOU,0.6924,83.3333,9800.0,3.0,2.0,1.0,2.0
+simultaneous,RS,0.6914,100.0,19200.0,1.0,1.0,4.0,2.0
+simultaneous,AG_tuned,0.6923,70.0,12400.0,2.0,3.0,2.0,2.3333
+simultaneous,AG,0.693,53.3333,13400.0,4.0,4.0,3.0,3.6667
+flexible,TABOU,0.6694,96.6667,5400.0,1.0,1.0,1.0,1.0
+flexible,RS,0.6696,90.0,24100.0,2.0,2.0,4.0,2.6667
+flexible,AG_tuned,0.6705,66.6667,14600.0,3.0,3.0,3.0,3.0
+flexible,AG,0.6728,53.3333,13450.0,4.0,4.0,2.0,3.3333
